@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statlas — National Statistics, Compared</title>
+<meta name="description" content="Statlas: an atlas of national statistics. Twelve countries, five long-run indicators, every figure sourced and dated — compare, rank and read the trends.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="mast-top">
+    <p class="mast-kicker">An atlas of national statistics</p>
+    <p class="mast-date">Figures to 2023 · Sources on every page</p>
+  </div>
+  <a class="wordmark" href="#/">STATLAS</a>
+  <p class="mast-sub">Twelve countries, measured the same way — population, wealth, health and the connected world, 2000 to today.</p>
+  <nav class="mainnav" aria-label="Main">
+    <a href="#/" data-nav="home">Countries</a>
+    <a href="#/compare" data-nav="compare">Compare</a>
+    <a href="#/data" data-nav="data">Data table</a>
+    <a href="#/method" data-nav="method">Sources &amp; method</a>
+  </nav>
+</header>
+
+<main id="app" class="page"></main>
+
+<footer class="sitefoot">
+  <p><strong>Statlas</strong> is a static reference site: no trackers, no network calls, every page works offline.</p>
+  <p>Figures are drawn from the World Bank's World Development Indicators and UN population estimates, rounded to make countries easy to compare. The year and source of every number are printed beside it — see <a href="#/method">Sources &amp; method</a>.</p>
+</footer>
+
+<noscript><p class="noscript">Statlas needs JavaScript to draw its charts and tables. The figures themselves live in the site's data files.</p></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>
